@@ -1,0 +1,17 @@
+# Node.js
+node_modules
+.env
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+.pnpm-store
+
+# Logs
+backend/logs/
+
+# Uploads
+backend/uploads/
+
+# Build artifacts
+dist
+build
